@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyGovPartner – Friendly, trustworthy partner in all government-related services.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for professional icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* New Custom styles based on the provided website theme (Sage and Cream) */
+        :root {
+            --primary-sage: #8FBC94; /* Muted Sage Green for CTAs/Success */
+            --dark-sage: #587E60; /* Darker Sage for Text/Headers/Trust */
+            --bg-cream: #FAF7F2; /* General Light Cream Background */
+            --light-taupe: #EAE4DC; /* Feature/Contact Box Light Background */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-cream);
+        }
+        .text-dark-sage {
+            color: var(--dark-sage);
+        }
+        .bg-dark-sage {
+            background-color: var(--dark-sage);
+        }
+        .bg-cream {
+            background-color: var(--bg-cream);
+        }
+        .bg-light-taupe {
+            background-color: var(--light-taupe);
+        }
+        /* Primary CTA Button (Sage) */
+        .btn-primary {
+            background-color: var(--primary-sage);
+            transition: all 0.2s;
+        }
+        .btn-primary:hover {
+            background-color: #79a87e; /* Slightly darker hover */
+            box-shadow: 0 4px 15px rgba(143, 188, 148, 0.4);
+        }
+        /* WhatsApp CTA (Keeping standard green for brand recognition) */
+        .whatsapp-cta {
+            background-color: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+        .whatsapp-cta:hover {
+            background-color: #128C7E;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-dark-sage flex items-center">
+                <i data-lucide="shield-check" class="w-6 h-6 mr-2 text-dark-sage"></i>
+                <span class="hidden sm:inline">MyGovPartner</span>
+                <span class="sm:hidden">MyGovPartner</span>
+            </div>
+            <!-- Link back to Odoo Website (Placeholder link - REPLACE THIS) -->
+            <a href="https://your-odoo-website.com" target="_blank" class="text-sm font-semibold text-dark-sage hover:text-[#79a87e] transition duration-150">
+                Go to Main Website &rarr;
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <main>
+        <div class="relative overflow-hidden pt-10 pb-16 md:pt-16 md:pb-24 bg-cream">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900">
+                        <span class="block text-gray-800">Your Simple Helper for</span>
+                        <!-- Simplified headline -->
+                        <span class="block mt-2 text-dark-sage">Papers, Schemes, and Starting a Business.</span>
+                    </h1>
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
+                        We are your friendly helper for all government paperwork and schemes. We simplify difficult forms (like **Aadhaar, Passport, PAN**) and show you how to get special **Government Benefits** and **Start a New Business**. No more confusion!
+                    </p>
+                    <!-- Floating CTA for mobile screens -->
+                    <a href="#contact-form" class="mt-8 mx-auto w-full max-w-sm inline-flex items-center justify-center px-8 py-3 border border-transparent text-lg font-medium rounded-xl text-white btn-primary md:hidden shadow-lg">
+                        <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                        Ask for Help Today
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Core Value Proposition and Trust (Simple Descriptions) -->
+        <div class="py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h2 class="text-base text-dark-sage font-semibold tracking-wide uppercase">What We Offer</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        Simple Support for Every Indian Citizen and Family
+                    </p>
+                </div>
+
+                <!-- Feature Grid updated to md:grid-cols-2 lg:grid-cols-4 for 4 items -->
+                <div class="mt-10">
+                    <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-x-8 md:gap-y-10">
+                        <!-- Feature 1: Documentation - Error-Free (Simplified) -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-xl bg-light-taupe text-dark-sage">
+                                    <i data-lucide="file-check" class="w-6 h-6"></i>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Correct Paperwork, First Time</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                We carefully check all your papers and forms. This means you won't make mistakes, and your application will be accepted by the government the very first time.
+                            </dd>
+                        </div>
+
+                        <!-- Feature 2: Documentation - Speed (Simplified) -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-xl bg-light-taupe text-dark-sage">
+                                    <i data-lucide="fast-forward" class="w-6 h-6"></i>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Get Documents Much Faster</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                We do the running around and follow-up work quickly. This helps you get your Aadhaar, Passport, or other documents much faster without wasting time.
+                            </dd>
+                        </div>
+
+                        <!-- Feature 3: Schemes & Benefits (Simplified) -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-xl bg-light-taupe text-dark-sage">
+                                    <i data-lucide="hand-heart" class="w-6 h-6"></i>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Find Government Help & Schemes</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                The government has many helpful programs (for money, housing, health). We find the right schemes for you or your family, and we show you exactly how to apply for them.
+                            </dd>
+                        </div>
+
+                        <!-- Feature 4: Business Guidance (Simplified) -->
+                        <div class="relative">
+                            <dt>
+                                <div class="absolute flex items-center justify-center h-12 w-12 rounded-xl bg-light-taupe text-dark-sage">
+                                    <i data-lucide="briefcase" class="w-6 h-6"></i>
+                                </div>
+                                <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Start Your Own Small Business</p>
+                            </dt>
+                            <dd class="mt-2 ml-16 text-base text-gray-500">
+                                If you want to open a new shop or start a small company, we give you clear advice on what papers you need and how to register your business properly.
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Contact and Conversion Section (The Form) -->
+        <div id="contact-form" class="bg-cream py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    
+                    <!-- Contact Information & Direct CTAs -->
+                    <div class="lg:pr-10">
+                        <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                            Ready to Start? Talk to Our Experts.
+                        </h2>
+                        <p class="mt-4 text-lg text-gray-600">
+                            Fill out the quick form or use the instant contact option below to get a response within minutes. We respect your privacy and never share your details.
+                        </p>
+
+                        <div class="mt-8 space-y-4">
+                            <!-- WhatsApp CTA (Linked to +918548089389) -->
+                            <a href="https://wa.me/918548089389?text=Hello%2C%20I%20need%20assistance%20with%20Govt%20Documentation%20or%20Schemes.%20My%20query%20is%3A" target="_blank" class="whatsapp-cta w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-xl text-white shadow-lg transition duration-150">
+                                <i data-lucide="message-square" class="w-5 h-5 mr-2"></i>
+                                **Chat on WhatsApp Now** (Instant Response)
+                            </a>
+                            <!-- Removed Email CTA button as requested -->
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-dark-sage mb-6">Quick Enquiry Form</h3>
+                        
+                        <!-- Using FormSubmit.co service to send email from static site -->
+                        <form id="enquiryForm" class="space-y-6" action="https://formsubmit.co/lensoflife2024@gmail.com" method="POST">
+                            <!-- Hidden fields required by FormSubmit.co -->
+                            <input type="hidden" name="_subject" value="New MyGovPartner Enquiry!">
+                            <input type="hidden" name="_template" value="table">
+                            <!-- You can add a hidden field for redirecting after submission if you host a separate "Thank You" page -->
+                            
+                            <div>
+                                <label for="full-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <div class="mt-1">
+                                    <input type="text" name="name" id="full-name" required placeholder="e.g., Sunil Varma" class="appearance-none block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-dark-sage focus:border-dark-sage sm:text-sm">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address (Required)</label>
+                                <div class="mt-1">
+                                    <input type="email" name="email" id="email" required placeholder="e.g., your.email@example.com" class="appearance-none block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-dark-sage focus:border-dark-sage sm:text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Mobile Number (Required for follow-up)</label>
+                                <div class="mt-1">
+                                    <input type="tel" name="phone" id="phone" required placeholder="e.g., 919900990099" pattern="[0-9]{10,15}" title="Enter your mobile number including country code" class="appearance-none block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-dark-sage focus:border-dark-sage sm:text-sm">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="city" class="block text-sm font-medium text-gray-700">City / Town (Required)</label>
+                                <div class="mt-1">
+                                    <input type="text" name="city" id="city" required placeholder="e.g., Bengaluru or Mumbai" class="appearance-none block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-dark-sage focus:border-dark-sage sm:text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="service" class="block text-sm font-medium text-gray-700">Service Needed</label>
+                                <div class="mt-1">
+                                    <select id="service" name="service" required class="block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-dark-sage focus:border-dark-sage sm:text-sm">
+                                        <option value="">Select a service...</option>
+                                        <!-- Documentation Services -->
+                                        <option value="aadhaar-correction">Aadhaar Card Correction/Update</option>
+                                        <option value="new-passport">New Passport (Fresh/Re-issue)</option>
+                                        <option value="pan-application">PAN Card Application/Correction</option>
+                                        <option value="voter-id">Voter ID Registration/Update</option>
+                                        <!-- Consultancy Services -->
+                                        <option value="scheme-consultation">Govt. Schemes & Benefit Consultation</option>
+                                        <option value="startup-consultation">Business & Startup Guidance</option>
+                                        <!-- Other -->
+                                        <option value="other">Other Documentation Service</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Detailed Query (Optional)</label>
+                                <div class="mt-1">
+                                    <textarea id="message" name="message" rows="3" placeholder="Briefly describe your specific requirement..." class="shadow-sm block w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-dark-sage focus:border-dark-sage sm:text-sm"></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-base font-medium text-white btn-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-dark-sage">
+                                Submit Enquiry & Get Callback
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-sage">
+        <div class="max-w-7xl mx-auto py-8 px-4 overflow-hidden sm:px-6 lg:px-8">
+            <p class="text-center text-base text-gray-300">
+                &copy; 2024 MyGovPartner. All rights reserved.
+            </p>
+            <p class="mt-2 text-center text-sm text-gray-400">
+                <a href="#" class="hover:text-white transition duration-150">Privacy Policy</a> | 
+                <a href="#" class="hover:text-white transition duration-150">Terms of Service</a> |
+                <!-- Link to your main Odoo site is crucial for SEO and navigation -->
+                <a href="https://your-odoo-website.com" target="_blank" class="hover:text-white transition duration-150 font-semibold">Our Main Office Site</a>
+            </p>
+            <p class="mt-4 text-center text-xs text-gray-500">
+                Disclaimer: We are a private documentation assistance service and are not affiliated with any Government of India ministry or department. We charge a service fee for expert guidance and application filing.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Icon Initialization -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        // The custom form submission handler was removed as formsubmit.co handles the submission via the HTML 'action' attribute.
+    </script>
+</body>
+</html>
